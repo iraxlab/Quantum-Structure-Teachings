@@ -1,23 +1,25 @@
-/* Quantum Structure Teachings — study site */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@700&family=Titillium+Web:ital,wght@0,400;0,600;0,700;1,400&display=swap");
+/* Quantum Structure Teachings — study site · IRA X LAB brand visuals (Dec 2026) */
 :root {
   /* Light, calm reading room: off-white paper, soft charcoal text, muted slate headings, amber + sage accents */
   --paper: #ffffff;
   --surface: #ffffff;
-  --sunk: #eef2f4;
-  --ink: #495464;          /* headings: soft slate blue, not navy */
-  --text: #383b42;         /* body text: soft charcoal */
-  --muted: #6f727b;
-  --line: #d1dce3;
-  --gold: #aa976c;
-  --gold-soft: #f1ede4;
-  --teal: #495464;
-  --teal-soft: #eaf0f3;
-  --red-soft: #e6e6e6;
-  --chip: #d1dce3;         /* soft fill for numbers and table heads */
+  --sunk: #D1DCE3;
+  --ink: #000000;          /* headings: soft slate blue, not navy */
+  --text: #000000;         /* body text: soft charcoal */
+  --muted: #000000;
+  --line: #D1DCE3;
+  --gold: #AA976C;
+  --gold-soft: #D1DCE3;
+  --teal: #000000;
+  --teal-soft: #FFFFFF;
+  --red-soft: #FFFFFF;
+  --chip: #D1DCE3;         /* soft fill for numbers and table heads */
   --side-w: 290px;
-  --radius: 10px;
-  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
-  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --radius: 3px;
+  --serif: "Titillium Web", "Segoe UI", sans-serif;
+  --sans: "Titillium Web", "Segoe UI", sans-serif;
+  --title: "Inter", "Segoe UI", sans-serif;
   color-scheme: light;
 }
 
@@ -279,7 +281,7 @@ mark { background: var(--gold-soft); color: inherit; padding: 0 2px; border-radi
 .season-soon { padding: 18px 20px; border: 1px dashed var(--line); border-radius: 12px; color: var(--muted); background: var(--paper); }
 
 /* ---------- Season 1 Essentials ---------- */
-:root { --rainbow: linear-gradient(90deg, #AA976C 0 20%, #89929A 20% 40%, #000000 40% 60%, #495464 60% 80%, #AABEC9 80% 100%); }
+:root { --rainbow: #AA976C; }
 .ess-rainbow { display: block; height: 7px; background: var(--rainbow); }
 
 /* sidebar link */
@@ -367,3 +369,109 @@ mark { background: var(--gold-soft); color: inherit; padding: 0 2px; border-radi
 .ess-close .ess-rainbow { position: absolute; left: 0; right: 0; bottom: 0; }
 @media (max-width: 960px) { .ess-hero { padding: 22px 18px 28px; } .ess-tag { display: none; } .ess-parts li { padding-left: 46px; } }
 @media print { .ess-hero, .ess-close, .ess-card header { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+
+
+/* =========================================================
+   IRA X LAB · BRAND VISUALS (applied Dec 14, 2026)
+   8 colours only · black or white text · Inter Bold caps titles ·
+   Titillium Web text · 3 px corners · no shadows, gradients or glow
+   ========================================================= */
+*, *::before, *::after { box-shadow: none !important; text-shadow: none !important; filter: none !important; }
+* { border-radius: 0 !important; }
+.btn, .chip, .dl, .sec-card, .pager a, .search-box input, .filter, details.qa, .table-wrap, .season, .seasons > li.season,
+.ess-link, .ess-banner, .ess-hero, .ess-close, .ess-theme, .ess-card, .ess-cycle li, .ess-chip, .card, .callout, .book { border-radius: 3px !important; }
+
+body { background: #FFFFFF; color: #000000; font: 18px/1.5 "Titillium Web", "Segoe UI", sans-serif; }
+p, li, td, figcaption, .muted, .subtitle, .lead, .footer, .sec-card-sub, .sec-card-method, .pager span, .sr-snip,
+.season-meta, .season-count, .season-note, .subnav a, .loop, .ess-rule small, .dl span, .search-results h4 { color: #000000; }
+a { color: #000000; text-decoration-thickness: 1px; }
+strong, b { font-weight: 700; }
+
+/* titles: Inter Bold, all caps */
+h1, h2, h3, .card h2, .ess-hero h1, .sec-card h3, .ess-card h3, .season-h {
+  font-family: "Inter", "Segoe UI", sans-serif !important; font-weight: 700 !important; text-transform: uppercase; letter-spacing: 0; color: #000000; }
+h1 { font-size: 36px; line-height: 1.25; }
+h2 { font-size: 27px; line-height: 1.3; border-top: 1px solid #D1DCE3; }
+h3 { font-size: 21px; line-height: 1.35; }
+.sec-card h3, .ess-card h3 { font-size: 18px; }
+.card h2 { font-size: 27px; }
+
+/* labels: short, capitals, 12 px, black */
+.kicker, .nav-label, .callout-title, .book-label, .inline-book, .sec-card-top, .sr-meta, .ess-label, .card-label, .card-bar,
+.ess-banner-kicker, .ess-hero-kicker, .ess-card-num, .ess-tag {
+  font-family: "Titillium Web", sans-serif !important; font-size: 12px !important; font-weight: 600 !important; letter-spacing: .09em; text-transform: uppercase; color: #000000; }
+h3 .num, .ess-pn, .done-mark, details.qa summary::after { color: #000000; }
+.subtitle, .sec-card-sub, .muted, .ess-core, .ess-hero p, .card-core, .loop { font-style: italic; }
+
+/* sidebar */
+.sidebar { font-size: 15px; }
+.brand-mark { display: none; }
+.topnav li.active > a, .secnav li.active .sec-row > a { background: #D1DCE3; color: #000000; }
+.subnav a.current { border-left-color: #000000; }
+.season.open > .season-head { background: #D1DCE3; }
+.nav-tools button { color: #000000; }
+
+/* buttons and chips */
+.btn, .chip { border: 1px solid #000000; color: #000000; background: #FFFFFF; font-weight: 600; }
+.btn.primary, .toggle-done.on { background: #000000; border-color: #000000; color: #FFFFFF; }
+.btn:hover, .chip:hover, .pager a:hover, .sec-card:hover, .dl:hover { border-color: #AA976C; }
+.sec-card:hover { transform: none; }
+
+/* notes: white page, thin accent line, no boxes */
+.callout, .callout.big { background: #FFFFFF; border: 0; border-left: 3px solid #AA976C; padding: 9px 18px; }
+.callout.teal, .callout.remember { background: #FFFFFF; border-left: 3px solid #AABEC9; }
+.book { background: #FFFFFF; border-left: 3px solid #AABEC9; color: #000000; padding: 9px 18px; }
+blockquote { color: #000000; border-left: 3px solid #AA976C; }
+mark { background: #D1DCE3; color: #000000; }
+
+/* steps and questions: hairlines, square numbers */
+.steps > li { border: 0; border-top: 1px solid #D1DCE3; background: #FFFFFF; }
+.steps > li::before { background: #000000; color: #FFFFFF; }
+details.qa { border: 0; border-top: 1px solid #D1DCE3; background: #FFFFFF; }
+details.qa summary { color: #000000; font-weight: 600; font-size: 18px; }
+.sec-num { background: #D1DCE3; color: #000000; }
+
+/* tables: Secret header, white text */
+.table-wrap { border: 0; }
+th { background: #495464; color: #FFFFFF; }
+td, td:first-child { color: #000000; }
+
+/* images: no frames */
+figure img { border: 0; padding: 0; background: #FFFFFF; }
+figcaption { text-align: left; font-size: 15px; }
+
+/* grids: never 2 columns */
+.figs.two, .pager, .card-cols, .sec-grid { grid-template-columns: 1fr; }
+.downloads { grid-template-columns: repeat(3, 1fr); }
+.ess-themes, .ess-rules, .ess-cycle { grid-template-columns: repeat(3, 1fr); }
+.pager .next { text-align: left; }
+@media (max-width: 960px) {
+  h1 { font-size: 27px; }
+  .downloads, .ess-themes, .ess-rules, .ess-cycle { grid-template-columns: 1fr; }
+}
+
+/* reminder cards */
+.card, .card-core, .card-words { border-width: 1px; }
+.card h2 { text-align: left; }
+.card-steps li { background: #D1DCE3; border-width: 1px; }
+
+/* Essentials pages: solid brand colours, no gradients */
+.ess-rainbow { height: 3px; background: #AA976C; }
+.ess-link, .ess-banner, .ess-hero, .ess-close { background: #495464; color: #FFFFFF; }
+.ess-link::after { height: 3px; background: #AA976C; }
+.ess-star, .ess-banner-kicker, .ess-hero-kicker, .ess-banner .ess-banner-go, .ess-close .ess-label, .ess-hero h1, .ess-hero p { color: #FFFFFF; opacity: 1; }
+.ess-story { background: #FFFFFF; border-left: 3px solid #AA976C; }
+.ess-safety { background: #FFFFFF; border-left: 3px solid #000000; }
+.ess-theme, .ess-card { border: 1px solid #D1DCE3; background: #FFFFFF; }
+.ess-rule, .ess-methods li { background: #FFFFFF; border-left-width: 3px; }
+.ess-rule strong, .ess-methods strong, .ess-method b, .ess-ans b, .ess-more, .ess-pn { color: #000000; }
+.ess-theme a:hover { background: #D1DCE3; }
+.ess-chip { border: 0; }
+.ess-tag { background: transparent; border: 1px solid currentColor; }
+.ess-parts li { border-top: 1px solid #D1DCE3; }
+/* text on each brand colour: light → black, dark → white */
+[style*="--c:#AA976C"] { --t: #000000 !important; }
+[style*="--c:#AABEC9"] { --t: #FFFFFF !important; --h: #000000 !important; }
+[style*="--c:#89929A"], [style*="--c:#495464"], [style*="--c:#000000"] { --t: #FFFFFF !important; }
+.callout.big { font-size: 18px; line-height: 1.5; }
+.ess-hero .ess-chip { border: 1px solid #FFFFFF; }
